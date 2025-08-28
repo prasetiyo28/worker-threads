@@ -1,0 +1,34 @@
+{
+  "info": {
+    "name": "Bank Transfer API",
+    "_postman_id": "12345678-abcd-efgh-ijkl-1234567890ab",
+    "description": "Collection untuk menguji API transfer dengan worker threads.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Transfer",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"amount\": 1500000,\n  \"channel\": \"MOBILE\",\n  \"country\": \"ID\",\n  \"customerAgeDays\": 400,\n  \"pastChargebacks\": 0\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/transfer",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["transfer"]
+        }
+      },
+      "response": []
+    }
+  ]
+}
